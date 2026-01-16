@@ -18,7 +18,7 @@ A client side scheduling app that allows users to create, manage, and view sched
     date,   // scheduled day
     time,   // scheduled day
     title   // event description
-}
+  }
   ```
   
 
