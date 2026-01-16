@@ -11,14 +11,14 @@ A client side scheduling app that allows users to create, manage, and view sched
 ## State Management
 - UI is always rendered from state (no DOM mutation shortcuts)
 - Events are stored as objects in a single `events` array
-- Each event includes:
-  `js
-{
+- Each event includes:<br>
+  ```javascript
+  {
     id,     // unique identifier
     date,   // scheduled day
     time,   // scheduled day
     title   // event description
 }
-  `
+  ```
   
 
