@@ -215,6 +215,19 @@ function clearFeedback() {
     feedback.classList.remove("error");
 }
 
+titleInput.addEventListener("input", () => {
+    if (titleInput.value.length > 100) {
+        titleInput.value = "";
+
+        showFeedback(
+            "Error: Maximum character limit is 100.",
+            true
+        );
+    } else {
+        clearFeedback();
+    }
+});
+
 // =========================================
 // 8. DASHBOARD STATISTICS
 // =========================================
