@@ -120,6 +120,14 @@ input:focus-visible {
     color: var(--text);
 }
 
+.character-limit {
+    align-self: flex-end;
+    color: var(--muted);
+    font-size: 12px;
+    font-weight: 400;
+    margin-top: -2px;
+}
+
 #event-form input:focus {
     border-color: var(--primary);
 }
