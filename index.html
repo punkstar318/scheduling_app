@@ -1,31 +1,64 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A simple daily scheduling app to organize and manage your events.">
     <link rel="stylesheet" href="styles.css">
-    <title>Scheduler</title>
+    <title>Daily Scheduler</title>
 </head>
-
 <body>
     <main class="app">
-        <h1>Daily Scheduler</h1>
-        <form id="event-form">
-            <label for="time">Time
-                <input type="time" id="time" required>
-            </label>
-
-            <label for="event">Event
-                <input type="text" id="title" placeholder="Meeting, task..." required>
-            </label>
-
-            <button type="submit">Add</button>
-        </form>
-        <section id="schedule" aria-live="polite"></section>
+        <header class="app-header">
+            <h1>Daily Scheduler</h1>
+            <p>Organize your schedule and keep track of upcoming events.</p>
+        </header>
+        <section class="event-entry" aria-labelledby="form-heading">
+            <h2 id="form-heading">Add an Event</h2>
+            <form id="event-form">
+                <label for="date">
+                    Date
+                    <input
+                        type="date"
+                        id="date"
+                        required
+                    >
+                </label>
+                <label for="time">
+                    Time
+                    <input
+                        type="time"
+                        id="time"
+                        required
+                    >
+                </label>
+                <label for="title">
+                    Event
+                    <input
+                        type="text"
+                        id="title"
+                        placeholder="Meeting, task..."
+                        maxlength="100"
+                        required
+                    >
+                </label>
+                <button type="submit" id="submit-button">
+                    Add Event
+                </button>
+            </form>
+            <p
+                id="form-feedback"
+                role="status"
+                aria-live="polite"
+            ></p>
+        </section>
+        <section
+            id="schedule"
+            class="schedule-section"
+            aria-label="Your schedule"
+            aria-live="polite"
+        ></section>
     </main>
-
     <script src="scripts.js"></script>
 </body>
-
 </html>
